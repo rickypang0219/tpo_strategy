@@ -1,0 +1,23 @@
+[project]
+name = "tpo-github"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.5",
+    "pandas>=2.3.3",
+    "polars>=1.35.2",
+    "pyarrow>=22.0.0",
+    "scipy>=1.16.3",
+    "seaborn>=0.13.2",
+    "yfinance>=0.2.66",
+]
+
+[dependency-groups]
+dev = [
+    "pyrefly>=0.44.1",
+    "pyright>=1.1.407",
+    "ruff>=0.14.8",
+]
